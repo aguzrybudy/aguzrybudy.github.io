@@ -32,7 +32,7 @@ description: Download and fork practical PHP and CodeIgniter starter repositorie
       </div>
       <div class="links">
         <a href="https://github.com/Aguzrybudy/CrudModalBootstrap">View Repository</a>
-        <a href="https://www.aguzrybudy.com/">Read Tutorial</a>
+        <a href="https://www.aguzrybudy.com/blog">Read Tutorial</a>
       </div>
     </article>
 
@@ -44,7 +44,7 @@ description: Download and fork practical PHP and CodeIgniter starter repositorie
       </div>
       <div class="links">
         <a href="https://github.com/Aguzrybudy/BcryptLogin">View Repository</a>
-        <a href="https://www.aguzrybudy.com/">Auth Guide</a>
+        <a href="https://www.aguzrybudy.com/blog">Auth Guide</a>
       </div>
     </article>
 
@@ -56,7 +56,7 @@ description: Download and fork practical PHP and CodeIgniter starter repositorie
       </div>
       <div class="links">
         <a href="https://github.com/Aguzrybudy/MultiAuth-Codeigniter-3.1.2">View Repository</a>
-        <a href="https://www.aguzrybudy.com/">Full Walkthrough</a>
+        <a href="https://www.aguzrybudy.com/blog">Full Walkthrough</a>
       </div>
     </article>
   </div>
