@@ -1,1 +1,13 @@
-theme: jekyll-theme-cayman
+title: Aguzrybudy Engineering Hub
+description: Open-source PHP, CodeIgniter, and web engineering starter repositories paired with tutorials on aguzrybudy.com.
+url: "https://aguzrybudy.github.io"
+baseurl: ""
+
+markdown: kramdown
+highlighter: rouge
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
